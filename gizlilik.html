@@ -1,0 +1,155 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Gizlilik Politikası · RelateAI</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main>
+<header>
+  <a class="brand" href="./">Relate<span>AI</span></a>
+  <nav><a href="kosullar">Koşullar</a><a href="destek">Destek</a><a href="#en">English</a></nav>
+</header>
+
+<h1>Gizlilik Politikası</h1>
+<p class="muted">Son güncelleme: 25 Aralık 2026</p>
+
+<p>RelateAI, çiftlerin her gün birbirine bir soru sorup cevaplamasına, ortak hedefler ve özel günler tutmasına ve isterlerse yapay zekâ destekli bir koçla konuşmasına yarayan bir uygulamadır. Bu politika hangi verileri topladığımızı, neden topladığımızı ve kimlerle paylaştığımızı anlatır.</p>
+
+<h2>Sorumlu</h2>
+<p>[AD SOYAD VEYA ŞİRKET ADI], [ADRES]. İletişim: <a href="mailto:destek@relateai.app">destek@relateai.app</a></p>
+
+<h2>Topladığımız veriler</h2>
+<table>
+  <tr><th>Veri</th><th>Neden</th></tr>
+  <tr><td>E-posta adresi ya da Apple/Google hesap kimliği</td><td>Giriş yapabilmen ve hesabının sana ait kalması için. Şifre belirlersen onu Supabase şifrelenmiş (geri çevrilemez) biçimde saklar; biz göremeyiz</td></tr>
+  <tr><td>Görünen adın</td><td>Partnerinin seni tanıması için</td></tr>
+  <tr><td>Günün sorusuna cevapların</td><td>Senin ve (ikiniz de cevapladıktan sonra) partnerinin görmesi için</td></tr>
+  <tr><td>Günlük notların</td><td>Yalnızca sen görürsün; "partnerle paylaş" dersen partnerin de görür</td></tr>
+  <tr><td>Hedefler ve özel günler</td><td>Seninle ve partnerinle paylaşılır</td></tr>
+  <tr><td>İç hava durumun, "Seni düşünüyorum" dokunuşların ve cevaplara verdiğin tepkiler</td><td>Partnerinin o gün nasıl olduğunu görmesi için; yalnızca son durum saklanır</td></tr>
+  <tr><td>"Beni ne kadar tanıyorsun?" oyunundaki seçimlerin</td><td>İkiniz de turu bitirince sonucu birlikte görmeniz için</td></tr>
+  <tr><td>Bildirim adresin (telefonunun Apple bildirim kimliği) ve bildirim dilin</td><td>Partnerin cevaplayınca ya da seni düşündüğünde haber verebilmek için; bildirimde cevabın metni yer almaz</td></tr>
+  <tr><td>Abonelik durumu</td><td>Premium özellikleri açmak için (ödeme bilgilerini biz görmeyiz)</td></tr>
+  <tr><td>Haftalık AI mesaj sayısı</td><td>Ücretsiz kullanım sınırını uygulamak için</td></tr>
+  <tr><td>Bildirdiğin AI cevapları</td><td>Uygunsuz cevapları incelemek için</td></tr>
+</table>
+<p>Reklam kimliği, konum, rehber ya da analiz/izleme araçları kullanmıyoruz. Verilerini satmıyoruz ve reklam için kullanmıyoruz.</p>
+<p>Hatırlatma saatin, ilk kullanım ipuçları ve uygulama kilidi gibi ayarlar yalnızca telefonunda saklanır. AI iznin hesabında da saklanır; böylece cevabın sen izin vermeden partnerinin istediği bir öneri ya da özet için yapay zekâya gönderilmez. Uygulama kilidini açarsan Face ID ya da parmak izi kontrolünü telefonun yapar; biz bu verileri görmeyiz.</p>
+
+<h2>Yapay zekâ (AI Koç ve öneriler)</h2>
+<p>AI özelliklerini ilk kullandığında uygulama senden izin ister. İzin verirsen:</p>
+<ul>
+  <li><strong>AI Koç</strong>'a yazdığın mesajlar cevap üretmek için OpenAI'a gönderilir. Sohbetler bizim sunucumuzda saklanmaz; yalnızca telefonunda kalır. "Yeni sohbet" deyince, çıkış yapınca ya da hesabını silince telefonundan da silinir.</li>
+  <li><strong>Söylemeden önce</strong> bölümüne yazdığın mesaj, daha yumuşak bir hâli yazılsın diye OpenAI'a gönderilir; sunucumuzda saklanmaz.</li>
+  <li><strong>Günün önerisi</strong> için o günün sorusu ve cevaplar (ikiniz de cevapladıysanız ve ikiniz de AI izni verdiyseniz ikinizin cevabı) OpenAI'a gönderilir. Üretilen öneri, ikinizin tekrar görebilmesi için saklanır.</li>
+  <li><strong>Ay özeti</strong> için son 30 günün soruları ve cevapları (partnerinin cevapları yalnızca o da izin verdiyse) OpenAI'a gönderilir. Üretilen özet saklanır.</li>
+</ul>
+<p>OpenAI bu verileri yalnızca bize hizmet vermek için işler; API üzerinden gelen verileri modellerini eğitmek için kullanmaz. AI'ın verdiği cevaplar bilgilendirme amaçlıdır; terapi, tıbbi ya da hukuki tavsiye yerine geçmez.</p>
+
+<h2>Verilerini kimlerle paylaşıyoruz</h2>
+<table>
+  <tr><th>Hizmet</th><th>Ne için</th><th>Konum</th></tr>
+  <tr><td>Supabase</td><td>Veritabanı ve giriş</td><td>AB (Frankfurt)</td></tr>
+  <tr><td>Supabase (Edge Functions)</td><td>Sunucu fonksiyonları: eşleşme, bildirim gönderme, AI isteklerinin iletilmesi, hesap silme (veri saklamaz)</td><td>Sana en yakın veri merkezi (şirket ABD'de)</td></tr>
+  <tr><td>Google (Gmail)</td><td>Giriş, doğrulama ve şifre sıfırlama e-postalarını göndermek</td><td>ABD</td></tr>
+  <tr><td>OpenAI</td><td>AI Koç, öneriler, mesaj yumuşatma ve ay özeti (yalnızca iznini verdiysen)</td><td>ABD</td></tr>
+  <tr><td>RevenueCat</td><td>Abonelik durumunun takibi</td><td>ABD</td></tr>
+  <tr><td>Apple, Google</td><td>Apple/Google ile giriş, uygulama içi satın alma, bildirimlerin telefonuna iletilmesi (Apple)</td><td>ABD</td></tr>
+</table>
+<p>AB dışına aktarımlarda standart sözleşme maddeleri gibi yasal güvencelere dayanılır. Yasal bir zorunluluk olmadıkça verilerini başka kimseyle paylaşmayız.</p>
+
+<h2>Hukuki dayanak</h2>
+<p>Hesabını ve uygulamanın temel özelliklerini sunmak için sözleşmenin ifası (GDPR m. 6/1-b), AI özellikleri için açık rızan (m. 6/1-a; uygulamada istediğin zaman geri alabilirsin), kötüye kullanımı önlemek için meşru menfaat (m. 6/1-f).</p>
+
+<h2>Saklama ve silme</h2>
+<p>Verilerin hesabın açık olduğu sürece saklanır. Uygulamada <strong>Ayarlar &gt; Hesabımı sil</strong> ile hesabını ve tüm verilerini kalıcı olarak silebilirsin; silme hemen gerçekleşir. Partnerinle ortak kullandığınız hedefler ve özel günler partnerinde kalır. Partnerinden ayrılırsan ortak canlı durumunuz, oyun sonuçlarınız ve ay özetiniz silinir. Apple ile giriş yaptıysan Apple tarafındaki uygulama yetkisi de iptal edilir. Uygulamaya erişemiyorsan <a href="destek#hesap-silme">destek sayfasındaki</a> adımlarla da isteyebilirsin.</p>
+
+<h2>Hakların</h2>
+<p>Verilerine erişme, düzeltme, silme, işlemeyi kısıtlama, itiraz etme, taşıma ve verdiğin izni geri alma hakkın var. Bunun için <a href="mailto:destek@relateai.app">destek@relateai.app</a> adresine yaz. Yaşadığın ülkedeki veri koruma kurumuna şikâyette de bulunabilirsin.</p>
+
+<h2>Güvenlik</h2>
+<p>Veriler şifreli bağlantıyla taşınır. Veritabanı güvenlik kurallarıyla korunur: bir kullanıcı yalnızca kendi verisini ve bağlı olduğu çiftin paylaşılan verisini görebilir. API anahtarları yalnızca sunucuda tutulur.</p>
+
+<h2>Çocuklar</h2>
+<p>RelateAI 16 yaşından küçükler için değildir ve bilerek onlardan veri toplamayız.</p>
+
+<h2>Değişiklikler</h2>
+<p>Bu politikayı güncellersek tarihi değiştirir, önemli değişiklikleri uygulamada duyururuz.</p>
+
+<hr>
+
+<section id="en" lang="en">
+<h1>Privacy Policy</h1>
+<p class="muted">Last updated: December 25, 2026</p>
+
+<p>RelateAI helps couples answer a daily question together, keep shared goals and special days, and, if they choose, talk to an AI-powered coach. This policy explains what data we collect, why, and who we share it with.</p>
+
+<h2>Controller</h2>
+<p>[NAME OR COMPANY], [ADDRESS]. Contact: <a href="mailto:destek@relateai.app">destek@relateai.app</a></p>
+
+<h2>Data we collect</h2>
+<table>
+  <tr><th>Data</th><th>Why</th></tr>
+  <tr><td>Email address or Apple/Google account ID</td><td>To sign you in and keep your account yours. If you set a password, Supabase stores it in hashed form; we cannot see it</td></tr>
+  <tr><td>Display name</td><td>So your partner recognizes you</td></tr>
+  <tr><td>Answers to the daily question</td><td>Visible to you and, once you have both answered, to your partner</td></tr>
+  <tr><td>Journal entries</td><td>Only you see them, unless you choose "share with partner"</td></tr>
+  <tr><td>Goals and special days</td><td>Shared between you and your partner</td></tr>
+  <tr><td>Your inner weather, "Thinking of you" taps and reactions to answers</td><td>So your partner can see how you are that day; only the latest state is kept</td></tr>
+  <tr><td>Your choices in the "How well do you know me?" game</td><td>So you can see the result together once you have both finished a round</td></tr>
+  <tr><td>Your notification address (your phone's Apple push ID) and notification language</td><td>To let you know when your partner answers or is thinking of you; notifications never contain the answer itself</td></tr>
+  <tr><td>Subscription status</td><td>To unlock premium features (we never see payment details)</td></tr>
+  <tr><td>Weekly AI message count</td><td>To apply the free usage limit</td></tr>
+  <tr><td>AI replies you report</td><td>To review inappropriate replies</td></tr>
+</table>
+<p>We do not use advertising IDs, location, contacts, or analytics/tracking tools. We do not sell your data or use it for advertising.</p>
+<p>Settings such as your reminder time, first-use tips and the app lock are stored only on your phone. Your AI consent is also stored with your account, so your answer is not sent to the AI for a suggestion or recap your partner requests unless you have agreed. If you turn on the app lock, your phone performs the Face ID or fingerprint check; we never see that data.</p>
+
+<h2>AI (AI Coach and suggestions)</h2>
+<p>The app asks for your permission the first time you use an AI feature. If you agree:</p>
+<ul>
+  <li>Messages you write to the <strong>AI Coach</strong> are sent to OpenAI to generate a reply. Chats are not stored on our servers; they stay only on your phone and are removed when you start a new chat, sign out or delete your account.</li>
+  <li>The message you write in <strong>Before you say it</strong> is sent to OpenAI to write a gentler version; it is not stored on our servers.</li>
+  <li>For the <strong>daily suggestion</strong>, the day's question and answers (both answers once you have both answered and both agreed to AI features) are sent to OpenAI. The suggestion is stored so you can both see it again.</li>
+  <li>For the <strong>monthly recap</strong>, the questions and answers of the last 30 days (your partner's answers only if they have agreed too) are sent to OpenAI. The recap is stored.</li>
+</ul>
+<p>OpenAI processes this data only to provide the service to us; it does not use API data to train its models. AI replies are for information only and are not a substitute for therapy or medical or legal advice.</p>
+
+<h2>Who we share data with</h2>
+<table>
+  <tr><th>Service</th><th>Purpose</th><th>Location</th></tr>
+  <tr><td>Supabase</td><td>Database and sign-in</td><td>EU (Frankfurt)</td></tr>
+  <tr><td>Supabase (Edge Functions)</td><td>Server functions: pairing, sending notifications, forwarding AI requests, account deletion (stores no data)</td><td>Data center closest to you (company in the USA)</td></tr>
+  <tr><td>Google (Gmail)</td><td>Sending sign-in, verification and password reset emails</td><td>USA</td></tr>
+  <tr><td>OpenAI</td><td>AI Coach, suggestions, message softening and monthly recap (only with your consent)</td><td>USA</td></tr>
+  <tr><td>RevenueCat</td><td>Subscription status</td><td>USA</td></tr>
+  <tr><td>Apple, Google</td><td>Sign in with Apple/Google, in-app purchases, delivering notifications to your phone (Apple)</td><td>USA</td></tr>
+</table>
+<p>Transfers outside the EU rely on legal safeguards such as standard contractual clauses. We share your data with no one else unless required by law.</p>
+
+<h2>Legal basis</h2>
+<p>Performance of a contract to provide your account and the app's core features (GDPR Art. 6(1)(b)), your consent for AI features (Art. 6(1)(a); you can withdraw it in the app at any time), and legitimate interest in preventing abuse (Art. 6(1)(f)).</p>
+
+<h2>Retention and deletion</h2>
+<p>We keep your data while your account is open. In the app, <strong>Settings &gt; Delete my account</strong> permanently deletes your account and all your data immediately. Goals and special days you shared with a partner stay with your partner. If you unpair, your shared live status, game results and monthly recaps are deleted. If you signed in with Apple, the app's Apple authorization is revoked too. If you cannot access the app, you can request deletion as described on the <a href="destek#delete-account">support page</a>.</p>
+
+<h2>Your rights</h2>
+<p>You have the right to access, correct, delete, restrict, object to and port your data, and to withdraw consent. Email <a href="mailto:destek@relateai.app">destek@relateai.app</a>. You may also complain to the data protection authority in your country.</p>
+
+<h2>Security</h2>
+<p>Data is encrypted in transit. The database is protected by security rules: a user can only see their own data and the shared data of the couple they belong to. API keys are kept on the server only.</p>
+
+<h2>Children</h2>
+<p>RelateAI is not intended for anyone under 16, and we do not knowingly collect their data.</p>
+
+<h2>Changes</h2>
+<p>If we update this policy, we will change the date above and announce significant changes in the app.</p>
+</section>
+
+<footer>© 2026 RelateAI · <a href="kosullar">Koşullar / Terms</a> · <a href="destek">Destek / Support</a></footer>
+</main>
+</body>
+</html>

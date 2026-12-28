@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<meta name="referrer" content="no-referrer">
+<title>RelateAI · Giriş</title>
+<link rel="icon" href="favicon.png">
+<link rel="stylesheet" href="style.css">
+<style>
+  .open { display: inline-block; margin: 18px 0 8px; padding: 14px 26px; border-radius: 14px; background: var(--accent); color: #fff; font-weight: 600; text-decoration: none; }
+  [hidden] { display: none !important; }
+</style>
+</head>
+<body>
+<!--
+  E-postadaki bağlantı doğrudan buraya gelir (adreste token_hash ve type olur; bkz. supabase/templates).
+  Sayfa bu iki değeri uygulamaya verir: relateai://auth-callback?token_hash=...&type=...  Giriş uygulamada tamamlanır.
+  Bağlantı tek kullanımlıktır; sayfa onu kullanmaz ve hiçbir şey kaydetmez (e-posta tarayıcıları bağlantıyı bozamaz).
+-->
+<main>
+<header><span class="brand">Relate<span>AI</span></span></header>
+
+<section id="ok" hidden>
+  <h1 data-tr="Uygulamaya dönülüyor…" data-en="Opening the app…"></h1>
+  <p data-tr="Uygulama kendiliğinden açılmadıysa aşağıdaki düğmeye dokun." data-en="If the app didn't open by itself, tap the button below."></p>
+  <a class="open" id="open" href="#" data-tr="RelateAI'de aç" data-en="Open in RelateAI"></a>
+  <p class="muted" data-tr="Bu bağlantıyı RelateAI'nin yüklü olduğu telefonda aç. RelateAI yüklü değilse önce uygulamayı yükle, sonra yeni bir bağlantı iste." data-en="Open this link on the phone where RelateAI is installed. If RelateAI isn't installed, install it first and request a new link."></p>
+</section>
+
+<section id="bad" hidden>
+  <h1 data-tr="Bağlantı geçersiz" data-en="Invalid link"></h1>
+  <p data-tr="Bu bağlantı eksik ya da süresi dolmuş. Uygulamadan yeni bir bağlantı iste." data-en="This link is incomplete or has expired. Request a new one from the app."></p>
+</section>
+</main>
+
+<script>
+  (function () {
+    var en = !/^tr\b/i.test(navigator.language || '');
+    document.documentElement.lang = en ? 'en' : 'tr';
+    if (en) document.title = 'RelateAI · Sign in';
+    document.querySelectorAll('[data-tr]').forEach(function (el) {
+      el.textContent = el.getAttribute(en ? 'data-en' : 'data-tr');
+    });
+
+    var params = new URLSearchParams(location.search);
+    var token = params.get('token_hash') || '';
+    var type = params.get('type') || '';
+    var valid = /^[\w-]{20,200}$/.test(token) && (type === 'email' || type === 'recovery');
+    document.getElementById(valid ? 'ok' : 'bad').hidden = false;
+    if (!valid) return;
+
+    var target = 'relateai://auth-callback?token_hash=' + encodeURIComponent(token) + '&type=' + type;
+    document.getElementById('open').href = target;
+    // Tarayıcı izin verirse uygulama hemen açılır; vermezse düğme kalır
+    location.replace(target);
+  })();
+</script>
+</body>
+</html>
